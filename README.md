@@ -7,5 +7,5 @@
 - Staggered animation  
 ---  
 ## Links  
-- [Repo link](https://github.com/siddik-rahman/Social-proof-section-master)  
-- [Live link](https://siddik-rahman.github.io/Social-proof-section-master/)
+- [Repo link](https://github.com/siddik-rahman/social-proof-section-master)  
+- [Live link](https://siddik-rahman.github.io/social-proof-section-master/)
